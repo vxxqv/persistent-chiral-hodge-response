@@ -1,5 +1,7 @@
 # Persistent Chiral Hodge Response
 
+[Versioned code and geometry archive](https://github.com/vxxqv/persistent-chiral-hodge-response/releases/tag/v1.0.0)
+
 Research software, selected source data and generated molecular geometries for persistent chiral Hodge responses, conformer-law geometry and constrained molecular motion. Version 1.0.0.
 
 Author: Vivaan Patni (GitHub: vxxqv).
